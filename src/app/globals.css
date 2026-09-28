@@ -1,0 +1,120 @@
+@import "tailwindcss";
+
+/* ─── Design Tokens ─────────────────────────────────── */
+@theme {
+  --color-red-dark:    #e87429;
+  --color-red-light:   #e87429;
+  --color-brand-orange:#e87429;
+  --color-brand-black: #0a0a0a;
+  --color-brand-white: #f5f5f5;
+
+  --font-heading: var(--font-space-grotesk), system-ui, sans-serif;
+  --font-body:    var(--font-inter), system-ui, sans-serif;
+}
+
+/* ─── Day / Night Theme Variables ───────────────────── */
+:root,
+[data-theme="day"] {
+  --bg:          #f5f5f5;
+  --text:        #0a0a0a;
+  --text-muted:  #555555;
+  --surface:     #ffffff;
+  --border:      #e5e5e5;
+}
+
+[data-theme="night"] {
+  --bg:          #0a0a0a;
+  --text:        #f5f5f5;
+  --text-muted:  #aaaaaa;
+  --surface:     #111111;
+  --border:      #222222;
+}
+
+/* ─── Base ───────────────────────────────────────────── */
+html {
+  scroll-behavior: smooth;
+  overflow-x: clip;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: var(--font-body);
+  transition: background-color 0.8s ease, color 0.8s ease;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: clip;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+}
+
+/* ─── Utilities ──────────────────────────────────────── */
+
+/* Solid Brand Accent — buttons and accents */
+.bg-brand-red,
+.bg-red-gradient {
+  background-color: #e87429;
+  transition: background-color 0.2s ease;
+}
+
+.bg-brand-red:hover,
+.bg-red-gradient:hover {
+  background-color: #d46219;
+}
+
+/* Hide scrollbar but keep scroll */
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+/* Thin branded scrollbar */
+::-webkit-scrollbar {
+  width: 3px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #e87429;
+  border-radius: 2px;
+}
+
+/* ─── Marquee Loop Animation ─────────────────────────── */
+@keyframes marquee-loop {
+  0%   { transform: translateX(0); }
+  100% { transform: translateX(-33.3334%); }
+}
+
+.animate-marquee-loop {
+  animation: marquee-loop 14s linear infinite;
+  will-change: transform;
+}
+
+/* ─── Footer Theming & Wordmark Visibility ───────────── */
+[data-theme="night"] footer,
+footer.force-dark {
+  background-color: #0a0a0a !important;
+  color: #f5f5f5 !important;
+}
+
+[data-theme="night"] .footer-wordmark,
+footer.force-dark .footer-wordmark {
+  fill: #ffffff !important;
+  color: #ffffff !important;
+}
+
+[data-theme="day"] footer:not(.force-dark) {
+  background-color: #ffffff !important;
+  color: #0a0a0a !important;
+}
+
+[data-theme="day"] footer:not(.force-dark) .footer-wordmark {
+  fill: #0a0a0a !important;
+  color: #0a0a0a !important;
+}
