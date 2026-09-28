@@ -22,6 +22,10 @@ const NAV_LINKS: NavLink[] = [
   { label: "Menu", href: "/menu" },
 ];
 
+const MOBILE_NAV_LINKS: NavLink[] = NAV_LINKS.filter(
+  (link) => link.href !== "/lounge"
+);
+
 export function Navbar() {
   const { isNight } = useTheme();
   const pathname = usePathname();
@@ -220,7 +224,7 @@ export function Navbar() {
                 Explore Stakeout
               </span>
 
-              {NAV_LINKS.map((link, idx) => {
+              {MOBILE_NAV_LINKS.map((link, idx) => {
                 const isActive = pathname === link.href;
                 return (
                   <motion.div
@@ -250,7 +254,7 @@ export function Navbar() {
               <motion.div
                 initial={{ opacity: 0, x: -16 }}
                 animate={{ opacity: 1, x: 0 }}
-                transition={{ delay: NAV_LINKS.length * 0.04 }}
+                transition={{ delay: MOBILE_NAV_LINKS.length * 0.04 }}
                 className="pt-3"
               >
                 <Link

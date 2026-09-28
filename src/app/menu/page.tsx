@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Menu | Stakeout BT — Coming Soon",
+  title: "Menu | Stakeout BT Coming Soon",
   description:
     "The Stakeout BT menu is coming soon. Reserve your table now and experience Blantyre's premier restaurant and bar.",
   alternates: {
@@ -12,77 +12,52 @@ export const metadata: Metadata = {
 
 export default function MenuPage() {
   return (
-    <div className="flex flex-row w-full" style={{ minHeight: "100svh" }}>
+    <div className="flex flex-row w-full min-h-[100svh] h-[100svh] overflow-hidden bg-white">
 
-      {/* ─── LEFT PANEL: Orange + Full-height vertical STAKEOUT ─── */}
+      {/* LEFT PANEL: Orange background with full-height vertical STAKEOUT SVG wordmark (matching the footer) */}
       <div
-        className="relative flex-none overflow-hidden"
+        className="relative shrink-0 flex items-center justify-center overflow-hidden h-full select-none"
         style={{
           backgroundColor: "#e87429",
-          width: "clamp(80px, 28vw, 320px)",
-          minHeight: "100svh",
+          width: "clamp(74px, 20vw, 220px)",
         }}
       >
-        {/* Inner flex column — pushes text to fill from top to bottom */}
-        <div
-          className="flex flex-col items-center justify-between w-full"
-          style={{ height: "100svh", padding: "clamp(20px, 4vh, 48px) 0" }}
-        >
-          {/* Small top label: MENU */}
-          <span
-            className="select-none font-bold uppercase text-white/60"
-            style={{
-              fontSize: "clamp(0.45rem, 0.9vw, 0.7rem)",
-              writingMode: "vertical-rl",
-              transform: "rotate(180deg)",
-              letterSpacing: "0.5em",
-            }}
+        <div className="w-full h-full flex items-center justify-center py-4 sm:py-6">
+          <svg
+            viewBox="0 0 130 1000"
+            className="h-[92svh] w-full block select-none pointer-events-none"
+            preserveAspectRatio="xMidYMid meet"
+            aria-label="Stakeout"
+            role="img"
           >
-            MENU
-          </span>
-
-          {/* Big vertical word: STAKEOUT — fills remaining space */}
-          <span
-            className="select-none font-black uppercase text-white flex-1 flex items-center justify-center"
-            style={{
-              fontSize: "clamp(2.6rem, 8.5vw, 9.5rem)",
-              writingMode: "vertical-rl",
-              transform: "rotate(180deg)",
-              letterSpacing: "-0.03em",
-              lineHeight: 0.88,
-              textShadow: "0 6px 40px rgba(0,0,0,0.15)",
-              /* Stretch to fill the column height */
-              height: "100%",
-            }}
-          >
-            STAKEOUT
-          </span>
-
-          {/* Small bottom label: BT */}
-          <span
-            className="select-none font-bold uppercase text-white/60"
-            style={{
-              fontSize: "clamp(0.45rem, 0.9vw, 0.7rem)",
-              writingMode: "vertical-rl",
-              transform: "rotate(180deg)",
-              letterSpacing: "0.5em",
-            }}
-          >
-            BT
-          </span>
+            <text
+              x="-500"
+              y="112"
+              transform="rotate(-90)"
+              textLength="940"
+              lengthAdjust="spacingAndGlyphs"
+              textAnchor="middle"
+              fill="#ffffff"
+              className="font-black uppercase"
+              style={{
+                fontFamily: "var(--font-heading)",
+                fontWeight: 900,
+                fontSize: "155px",
+              }}
+            >
+              Stakeout
+            </text>
+          </svg>
         </div>
       </div>
 
-      {/* ─── RIGHT PANEL: White + Coming Soon + Back button ────── */}
-      <div
-        className="flex-1 relative flex flex-col items-center justify-center px-6 sm:px-12"
-        style={{ backgroundColor: "#ffffff", minHeight: "100svh" }}
-      >
-        {/* Back button — top left absolute */}
+      {/* RIGHT PANEL: Clean White Coming Soon Content with Back Button */}
+      <div className="flex-1 relative flex flex-col items-center justify-center px-6 sm:px-12 md:px-16 overflow-y-auto h-full bg-white">
+
+        {/* Back button: top left */}
         <Link
           href="/"
-          className="absolute top-6 left-6 sm:top-8 sm:left-8 inline-flex items-center gap-2 font-semibold text-xs sm:text-sm transition-all hover:opacity-70 active:scale-95"
-          style={{ color: "#0a0a0a" }}
+          className="absolute top-6 left-6 sm:top-8 sm:left-8 inline-flex items-center gap-2 font-semibold text-xs sm:text-sm text-black transition-all hover:opacity-70 active:scale-95"
         >
           <svg
             xmlns="http://www.w3.org/2000/svg"
@@ -101,8 +76,8 @@ export default function MenuPage() {
           Back
         </Link>
 
-        {/* Content */}
-        <div className="max-w-xs sm:max-w-sm w-full flex flex-col gap-5">
+        {/* Main Content Box */}
+        <div className="max-w-xs sm:max-w-sm w-full flex flex-col gap-5 py-12">
 
           {/* Eyebrow */}
           <span
@@ -124,34 +99,31 @@ export default function MenuPage() {
             Coming<br />Soon.
           </h1>
 
-          {/* Divider */}
+          {/* Brand Divider */}
           <div
             className="rounded-full"
             style={{ width: "48px", height: "4px", backgroundColor: "#e87429" }}
           />
 
-          {/* Description */}
-          <p
-            className="text-sm leading-relaxed"
-            style={{ color: "#555555" }}
-          >
-            We&apos;re crafting something special. Our full menu, from flame-grilled
+          {/* Description (no em dashes) */}
+          <p className="text-sm leading-relaxed text-zinc-600">
+            We are crafting something special. Our full menu, from flame-grilled
             signatures to handcrafted cocktails, will be available here very soon.
           </p>
 
-          {/* CTAs */}
+          {/* Reserve CTA */}
           <div className="flex flex-col gap-3 pt-1">
             <Link
               href="/#reserve"
-              className="inline-flex items-center justify-center font-semibold text-xs sm:text-sm px-5 py-3 rounded-xl text-white transition-all hover:scale-105 active:scale-95 shadow-md"
+              className="inline-flex items-center justify-center font-semibold text-xs sm:text-sm px-5 py-3 rounded-xl text-white transition-all hover:scale-105 active:scale-95 shadow-md text-center"
               style={{ backgroundColor: "#e87429" }}
             >
               Reserve a Table
             </Link>
           </div>
 
-          {/* WhatsApp hint */}
-          <p className="text-[0.65rem] sm:text-xs" style={{ color: "#aaaaaa" }}>
+          {/* WhatsApp contact */}
+          <p className="text-[0.65rem] sm:text-xs text-zinc-400">
             Reach us on{" "}
             <a
               href="https://wa.me/265882767664"

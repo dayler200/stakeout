@@ -37,11 +37,13 @@ export function Hero() {
           <span className="inline-block text-xs uppercase tracking-[0.25em] font-semibold text-[#e87429] mb-4">
             Restaurant &amp; Bar
           </span>
-          <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight text-black max-w-3xl leading-[1.08]">
-            Where every meal is a <span className="text-[#e87429]">moment</span>.
+
+          <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight text-black max-w-4xl leading-[1.08]">
+            Sip, Savor, and Be <span className="text-[#e87429]">Entertained</span>.
           </h1>
-          <p className="mt-6 text-base sm:text-lg md:text-xl text-zinc-700 max-w-xl font-normal leading-relaxed">
-            Refined daytime dining, artisanal grills, and relaxed conversations in the heart of Blantyre.
+
+          <p className="mt-5 text-base sm:text-lg md:text-xl text-zinc-700 max-w-2xl font-normal leading-relaxed">
+            Stakeout Bar &amp; Restaurant, now under the vibrant management of Entertainers Promotions.
           </p>
 
           {/* Mobile CTA: View Menu */}

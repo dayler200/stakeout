@@ -25,7 +25,7 @@ const EXPLORE_LINKS = [
 const SOCIALS = [
   {
     name: "Instagram",
-    href: "https://instagram.com/stakeout_bt",
+    href: "#",
     icon: faInstagram,
     color: "hover:text-pink-500 hover:border-pink-500/30",
   },
@@ -201,22 +201,25 @@ export function Footer({ forceDark = false }: { forceDark?: boolean } = {}) {
               Follow us
             </h4>
             <div className="flex items-center justify-center gap-3">
-              {SOCIALS.map((social) => (
-                <a
-                  key={social.name}
-                  href={social.href}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label={social.name}
-                  className={`w-10 h-10 rounded-full border flex items-center justify-center transition-all hover:scale-110 active:scale-95 ${
-                    effectiveNight
-                      ? "border-white/15 bg-white/5 text-zinc-300 hover:bg-white/10"
-                      : "border-black/10 bg-black/5 text-zinc-700 hover:bg-black/10"
-                  } ${social.color}`}
-                >
-                  <FontAwesomeIcon icon={social.icon} className="w-4 h-4" />
-                </a>
-              ))}
+              {SOCIALS.map((social) => {
+                const isHash = social.href === "#" || !social.href;
+                return (
+                  <a
+                    key={social.name}
+                    href={social.href}
+                    {...(!isHash && { target: "_blank", rel: "noopener noreferrer" })}
+                    onClick={isHash ? (e) => e.preventDefault() : undefined}
+                    aria-label={social.name}
+                    className={`w-10 h-10 rounded-full border flex items-center justify-center transition-all hover:scale-110 active:scale-95 ${
+                      effectiveNight
+                        ? "border-white/15 bg-white/5 text-zinc-300 hover:bg-white/10"
+                        : "border-black/10 bg-black/5 text-zinc-700 hover:bg-black/10"
+                    } ${social.color}`}
+                  >
+                    <FontAwesomeIcon icon={social.icon} className="w-4 h-4" />
+                  </a>
+                );
+              })}
             </div>
           </div>
         </div>

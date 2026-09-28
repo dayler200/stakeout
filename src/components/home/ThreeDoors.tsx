@@ -13,6 +13,7 @@ interface DoorCard {
   link: string;
   ctaText: string;
   imageUrl: string;
+  videoUrl?: string;
 }
 
 const DOORS: DoorCard[] = [
@@ -22,8 +23,7 @@ const DOORS: DoorCard[] = [
     subtitle: "Fine dining & flame grill",
     link: "/restaurant",
     ctaText: "Explore Restaurant",
-    imageUrl:
-      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=1000&auto=format&fit=crop",
+    imageUrl: "/stake (5).webp",
   },
   {
     id: "club",
@@ -31,7 +31,8 @@ const DOORS: DoorCard[] = [
     subtitle: "Nightlife & VIP service",
     link: "/club",
     ctaText: "Explore Bar",
-    imageUrl: "/stake (5).webp",
+    imageUrl: "/stake (1).webp",
+    videoUrl: "/hanna_1.mp4",
   },
 ];
 
@@ -76,15 +77,31 @@ export function ThreeDoors() {
               whileHover={{ y: -6 }}
               className="group relative rounded-3xl overflow-hidden h-[360px] sm:h-[390px] md:h-[410px] flex flex-col justify-end border border-black/10 dark:border-white/10 shadow-sm"
             >
-              {/* Background Image */}
-              <div className="absolute inset-0 -z-10 overflow-hidden">
-                <Image
-                  src={door.imageUrl}
-                  alt={door.title}
-                  fill
-                  sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
-                  className="object-cover object-center transition-transform duration-700 ease-out group-hover:scale-105"
-                />
+              {/* Background Media */}
+              <div className="absolute inset-0 -z-10 overflow-hidden bg-black">
+                {door.videoUrl ? (
+                  <>
+                    <video
+                      autoPlay
+                      loop
+                      muted
+                      playsInline
+                      poster={door.imageUrl}
+                      className="w-full h-full object-cover object-center transition-transform duration-700 ease-out group-hover:scale-105"
+                    >
+                      <source src={door.videoUrl} type="video/mp4" />
+                      <source src="/hanna.webm" type="video/webm" />
+                    </video>
+                  </>
+                ) : (
+                  <Image
+                    src={door.imageUrl}
+                    alt={door.title}
+                    fill
+                    sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                    className="object-cover object-center transition-transform duration-700 ease-out group-hover:scale-105"
+                  />
+                )}
               </div>
 
               {/* Smooth Bottom Gradient Overlay (doesn't go high, fades naturally without visible edge) */}
