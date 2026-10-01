@@ -1,8 +1,10 @@
 {
-  "name": "Rendezvous Exclusive",
-  "short_name": "Rendezvous",
+  "id": "/",
+  "name": "Stakeout BT",
+  "short_name": "Stakeout",
   "description": "Blantyre's premier dining and nightlife destination.",
   "start_url": "/",
+  "scope": "/",
   "icons": [
     {
       "src": "/android-chrome-192x192.png",
