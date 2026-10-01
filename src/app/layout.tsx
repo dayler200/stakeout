@@ -37,7 +37,7 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "Stakeout BT | Restaurant, Lounge & Club — Blantyre",
+    default: "Stakeout BT | Bar & Restaurant — Blantyre",
     template: "%s | Stakeout BT",
   },
   description:
