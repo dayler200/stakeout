@@ -15,7 +15,7 @@ export function RestaurantBento() {
           <div className="relative w-full rounded-2xl sm:rounded-3xl overflow-hidden bg-[#f0ecf5] h-40 sm:h-60 md:h-72 lg:h-80 flex items-end justify-center">
             <Image
               src="/waiter.png"
-              alt="Rendezvous service and hospitality"
+              alt="Stakeout service and hospitality"
               fill
               sizes="(max-width: 640px) 25vw, 20vw"
               className="object-contain object-bottom drop-shadow-md select-none"
