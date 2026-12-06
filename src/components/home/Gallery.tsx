@@ -62,7 +62,7 @@ const GALLERY = [
   {
     id: 7,
     bg: "#a8b0a0",
-    img: "/stakeouthero.webp",
+    img: "/other.jpg",
     w: 215,
     hLeft: 235,
     hRight: 270,

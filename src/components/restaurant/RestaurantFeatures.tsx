@@ -35,7 +35,7 @@ export function RestaurantFeatures() {
                 Every morning, our kitchen comes alive with farm-fresh herbs, highland greens, and prime cuts hand-selected from trusted regional producers. Over glowing woodfire coals, our culinary team transforms premium ingredients into plates that celebrate flavor, balance, and artistry.
               </p>
               <p className="text-zinc-600">
-                Whether you are joining us for an unhurried afternoon lunch or an intimate dinner gathering, Rendezvous provides an inviting sanctuary where every meal becomes a memorable occasion.
+                Whether you are joining us for an unhurried afternoon lunch or an intimate dinner gathering, Stakeout provides an inviting sanctuary where every meal becomes a memorable occasion.
               </p>
             </div>
           </motion.div>

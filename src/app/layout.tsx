@@ -71,9 +71,9 @@ export const metadata: Metadata = {
       "Blantyre's premier dining and nightlife destination. Experience signature fine dining, handcrafted cocktails, ambient soundscapes, and high-energy club nights.",
     images: [
       {
-        url: "/ogimage.jpg",
-        width: 1200,
-        height: 630,
+        url: "/hero.jpg",
+        width: 735,
+        height: 410,
         alt: "Stakeout BT — Restaurant, Lounge & Club in Blantyre",
         type: "image/jpeg",
       },
@@ -84,7 +84,7 @@ export const metadata: Metadata = {
     title: "Stakeout BT | Restaurant, Lounge & Club — Blantyre",
     description:
       "Blantyre's premier dining and nightlife destination. Book your table at Stakeout BT Restaurant, Lounge or Club.",
-    images: ["/ogimage.jpg"],
+    images: ["/hero.jpg"],
     creator: "@StakeoutBT",
   },
   icons: {
@@ -117,7 +117,7 @@ const jsonLd = {
       name: "Stakeout BT",
       alternateName: "Stakeout",
       url: siteUrl,
-      image: `${siteUrl}/ogimage.jpg`,
+      image: `${siteUrl}/hero.jpg`,
       description:
         "Blantyre's premier dining and nightlife destination featuring a fine dining restaurant, sophisticated cocktail lounge, and electric nightclub.",
       address: {

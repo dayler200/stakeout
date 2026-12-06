@@ -21,9 +21,9 @@ export const metadata: Metadata = {
     url: "/lounge",
     images: [
       {
-        url: "/ogimage.jpg",
-        width: 1200,
-        height: 630,
+        url: "/hero.jpg",
+        width: 735,
+        height: 410,
         alt: "Stakeout BT Lounge — Cocktails & Ambiance in Blantyre",
       },
     ],

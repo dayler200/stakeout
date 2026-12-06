@@ -1,4 +1,4 @@
-# Rendezvous
+# Stakeout
 
 **Website Plan | Restaurant, Lounge and Club | Blantyre, Malawi**
 
@@ -30,7 +30,7 @@ One mobile-first website with three worlds: the Restaurant, the Lounge and the C
 
 ## 3. Home Page Flow
 
-- **Hero:** full-screen video or photo with the Rendezvous name and a big Reserve button.
+- **Hero:** full-screen video or photo with the Stakeout name and a big Reserve button.
 - **Three doors:** three large tappable cards for Restaurant, Lounge and Club.
 - **Upcoming events:** a swipeable row of event cards.
 - **Who we are:** a short, punchy story of two to three lines.
@@ -88,7 +88,7 @@ The 60/30/10 color rule is dropped. Instead, the website changes its look with t
 | Text | Black | White |
 | Red | Buttons, highlights, big blocks | Buttons, highlights, big blocks |
 | Hero shows | Restaurant and food | Club or lounge and tonight's event |
-| Reserve button | Open for lunch | Tonight at Rendezvous |
+| Reserve button | Open for lunch | Tonight at Stakeout |
 | Status label | Open now or Opens at 5pm | Open now or Opens at 5pm |
 
 The exact red value is still to be confirmed and then locked as one Tailwind color token, so it is never approximated.
@@ -134,7 +134,7 @@ There is no glow anywhere on the website. That means no glowing shadows, no neon
 - Exact red color value.
 - Day to night switch time (for example 6pm), and whether visitors can also switch the look by hand.
 - The opening hours that drive the Open now label and the daytime versus night content.
-- Logo and brand assets for Rendezvous.
+- Logo and brand assets for Stakeout.
 - Photos, videos and event flyers (to be provided later).
 - Menu content: dishes, drinks, bottles and prices.
 - Opening hours, address, phone number and WhatsApp number.

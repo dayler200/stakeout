@@ -15,9 +15,9 @@ export const metadata: Metadata = {
     url: "/restaurant",
     images: [
       {
-        url: "/ogimage.jpg",
-        width: 1200,
-        height: 630,
+        url: "/hero.jpg",
+        width: 735,
+        height: 410,
         alt: "Stakeout BT Restaurant — Fine Dining in Blantyre",
       },
     ],

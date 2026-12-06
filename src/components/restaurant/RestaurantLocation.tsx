@@ -50,7 +50,7 @@ export function RestaurantLocation() {
               </svg>
             </span>
             <div>
-              <p className="text-sm sm:text-base font-semibold text-zinc-900">Rendezvous Restaurant</p>
+              <p className="text-sm sm:text-base font-semibold text-zinc-900">Stakeout Restaurant</p>
               <p className="text-sm text-zinc-500 mt-0.5 leading-snug">
                 Blantyre City Centre,<br />Blantyre, Malawi
               </p>

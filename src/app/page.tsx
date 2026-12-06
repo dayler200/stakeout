@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     description:
       "Step into Blantyre's premier dining and nightlife destination. Reserve your experience at Stakeout BT Restaurant, Lounge, or Club.",
     url: "/",
-    images: [{ url: "/ogimage.jpg", width: 1200, height: 630, alt: "Stakeout BT Blantyre" }],
+    images: [{ url: "/hero.jpg", width: 735, height: 410, alt: "Stakeout BT Blantyre" }],
   },
 };
 

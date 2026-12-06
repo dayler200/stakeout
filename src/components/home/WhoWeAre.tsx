@@ -79,7 +79,7 @@ export function WhoWeAre() {
           className="lg:col-span-5 relative w-full min-h-[300px] sm:min-h-[360px] rounded-2xl overflow-hidden shadow-lg border border-black/10 dark:border-white/10"
         >
           <Image
-            src="/stakeouthero.webp"
+            src="/nexttohero.jpg"
             alt="Stakeout Venue Ambience"
             fill
             sizes="(max-width: 1024px) 100vw, 42vw"
